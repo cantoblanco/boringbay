@@ -843,5 +843,12 @@
 		"name": "胡拉图说",
 		"description": "一个普通研究生的个人博客，记录思考、分享工具、观察生活。",
 		"github_username": "hulatu"
+	},
+		"132": {
+		"domain": "muyudada.dpdns.org",
+		"icon": "https://muyuimg.cc.cd/file/blog/QDZFevwC.webp",
+		"name": "Muyuの小窝",
+		"description": "永远相信美好的事情即将发生!",
+		"github_username": "MuyuDada"
 	}
 }

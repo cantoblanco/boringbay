@@ -240,9 +240,9 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/chocoboqjj" title="AdeleNaumann"><img src="https://avatars.githubusercontent.com/u/31750441?v=4" width="66;" alt="AdeleNaumann"/></a>
 <a href="https://github.com/jipa233" title="jipa233"><img src="https://avatars.githubusercontent.com/u/36941617?v=4" width="66;" alt="jipa233"/></a>
 <a href="https://github.com/qmxs" title="gitmba"><img src="https://avatars.githubusercontent.com/u/49803761?v=4" width="66;" alt="gitmba"/></a>
-<a href="https://github.com/maolog" title="Mauzhu"><img src="https://avatars.githubusercontent.com/u/17608225?v=4" width="66;" alt="Mauzhu"/></a>
 <a href="https://github.com/cxw521" title="taoziwei"><img src="https://avatars.githubusercontent.com/u/34087208?v=4" width="66;" alt="taoziwei"/></a>
 <a href="https://github.com/yunzeok" title="yunze"><img src="https://avatars.githubusercontent.com/u/97683172?v=4" width="66;" alt="yunze"/></a>
+<a href="https://github.com/QAQ-AWA" title="半团空气"><img src="https://avatars.githubusercontent.com/u/121289658?v=4" width="66;" alt="半团空气"/></a>
 <a href="https://github.com/yzl3014" title="圆周率3014"><img src="https://avatars.githubusercontent.com/u/79385954?v=4" width="66;" alt="圆周率3014"/></a>
 <a href="https://github.com/mfeng057" title="枫韵"><img src="https://avatars.githubusercontent.com/u/81139357?v=4" width="66;" alt="枫韵"/></a>
 <a href="https://github.com/xiongbao" title="熊宝"><img src="https://avatars.githubusercontent.com/u/4247191?v=4" width="66;" alt="熊宝"/></a>
@@ -252,6 +252,7 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/mcenahle" title="mcenahle"><img src="https://avatars.githubusercontent.com/u/85427807?v=4" width="66;" alt="mcenahle"/></a>
 <a href="https://github.com/Peter267" title="Peter267"><img src="https://avatars.githubusercontent.com/u/175904095?v=4" width="66;" alt="Peter267"/></a>
 <a href="https://github.com/awaae001" title="awaae"><img src="https://avatars.githubusercontent.com/u/108462724?v=4" width="66;" alt="awaae"/></a>
+<a href="https://github.com/maolog" title="Mauzhu"><img src="https://avatars.githubusercontent.com/u/17608225?v=4" width="66;" alt="Mauzhu"/></a>
 <a href="https://github.com/everfu" title="伍拾柒"><img src="https://avatars.githubusercontent.com/u/74389842?v=4" width="66;" alt="伍拾柒"/></a>
 <a href="https://github.com/CasearF" title="Caesar"><img src="https://avatars.githubusercontent.com/u/75901800?v=4" width="66;" alt="Caesar"/></a>
 <a href="https://github.com/acanyo" title="Handsome"><img src="https://avatars.githubusercontent.com/u/76821797?v=4" width="66;" alt="Handsome"/></a>

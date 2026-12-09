@@ -850,5 +850,14 @@
 		"name": "Muyuの小窝",
 		"description": "永远相信美好的事情即将发生!",
 		"github_username": "MuyuDada"
+	},
+	"133": {
+		"domain": "halfair.top",
+		"icon": "https://img.halfair.top/file/blog/1794040797226_avatar-deadpan.webp",
+		"name": "HalfAirの博客",
+		"description": "半团空气（HalfAir）的个人博客，记录技术折腾、数码外设和日常随笔。",
+		"github_username": "QAQ-AWA",
+		"tags": ["技术", "数码外设", "随笔", "游记"],
+		"feed_url": "https://halfair.top/rss.xml"
 	}
 }

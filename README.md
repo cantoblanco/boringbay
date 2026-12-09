@@ -266,9 +266,10 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/guangzhoueven" title="guangzhoueven"><img src="https://avatars.githubusercontent.com/u/193498313?v=4" width="66;" alt="guangzhoueven"/></a>
 <a href="https://github.com/Catwb" title="qiyao"><img src="https://avatars.githubusercontent.com/u/111560834?v=4" width="66;" alt="qiyao"/></a>
 <a href="https://github.com/dysf888" title="黑歌"><img src="https://avatars.githubusercontent.com/u/47450409?v=4" width="66;" alt="黑歌"/></a>
+<a href="https://github.com/tianhukj" title="tianhukj"><img src="https://avatars.githubusercontent.com/u/166341634?v=4" width="66;" alt="tianhukj"/></a>
 <a href="https://github.com/tech-fever" title="tech-fever"><img src="https://avatars.githubusercontent.com/u/105153585?v=4" width="66;" alt="tech-fever"/></a>
 <a href="https://github.com/spiritLHLS" title="spiritlhl"><img src="https://avatars.githubusercontent.com/u/103393591?v=4" width="66;" alt="spiritlhl"/></a>
-<a href="https://github.com/sefvcf" title="sefvcf"><img src="https://avatars.githubusercontent.com/u/134713676?v=4" width="66;" alt="sefvcf"/></a>
+<a href="https://github.com/sefvcf" title="pannb"><img src="https://avatars.githubusercontent.com/u/134713676?v=4" width="66;" alt="pannb"/></a>
 <a href="https://github.com/sdfghjwmbkdouble" title="sdfghjwmbkdouble"><img src="https://avatars.githubusercontent.com/u/153349302?v=4" width="66;" alt="sdfghjwmbkdouble"/></a>
 <a href="https://github.com/nieshilin" title="nieshilin"><img src="https://avatars.githubusercontent.com/u/116864248?v=4" width="66;" alt="nieshilin"/></a>
 <a href="https://github.com/miniwater" title="miniwater"><img src="https://avatars.githubusercontent.com/u/14000053?v=4" width="66;" alt="miniwater"/></a>
@@ -282,7 +283,6 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/imshadow" title="imshadow"><img src="https://avatars.githubusercontent.com/u/23455967?v=4" width="66;" alt="imshadow"/></a>
 <a href="https://github.com/hhhkkk520" title="Kris"><img src="https://avatars.githubusercontent.com/u/52115472?v=4" width="66;" alt="Kris"/></a>
 <a href="https://github.com/gankudadiz" title="gankudadiz"><img src="https://avatars.githubusercontent.com/u/102597939?v=4" width="66;" alt="gankudadiz"/></a>
-<a href="https://github.com/dreamerhe114514" title="dreamerhe114514"><img src="https://avatars.githubusercontent.com/u/156502065?v=4" width="66;" alt="dreamerhe114514"/></a>
 <a href="https://github.com/Lafcadia" title="Percival Zheng"><img src="https://avatars.githubusercontent.com/u/147896059?v=4" width="66;" alt="Percival Zheng"/></a>
 <a href="https://github.com/zaxigia" title="langpa"><img src="https://avatars.githubusercontent.com/u/63903027?v=4" width="66;" alt="langpa"/></a>
 <a href="https://github.com/hulatu" title="胡拉图说"><img src="https://avatars.githubusercontent.com/u/289111239?v=4" width="66;" alt="胡拉图说"/></a>
@@ -290,6 +290,7 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/ysicing" title="缘生"><img src="https://avatars.githubusercontent.com/u/8605565?v=4" width="66;" alt="缘生"/></a>
 <a href="https://github.com/qxuzhan" title="qxuzhan"><img src="https://avatars.githubusercontent.com/u/236300179?v=4" width="66;" alt="qxuzhan"/></a>
 <a href="https://github.com/xingwangzhe" title="王兴家"><img src="https://avatars.githubusercontent.com/u/162127610?v=4" width="66;" alt="王兴家"/></a>
+<a href="https://github.com/MuyuDada" title="牧屿"><img src="https://avatars.githubusercontent.com/u/68141057?v=4" width="66;" alt="牧屿"/></a>
 <a href="https://github.com/xiowo" title="MortalCat"><img src="https://avatars.githubusercontent.com/u/87068069?v=4" width="66;" alt="MortalCat"/></a>
 <a href="https://github.com/Elegy17" title="星然♚"><img src="https://avatars.githubusercontent.com/u/24751111?v=4" width="66;" alt="星然♚"/></a>
 <a href="https://github.com/wumingblog" title="wumingblog"><img src="https://avatars.githubusercontent.com/u/176279568?v=4" width="66;" alt="wumingblog"/></a>
@@ -304,7 +305,6 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/xmoieo" title="xMoieo"><img src="https://avatars.githubusercontent.com/u/249294085?v=4" width="66;" alt="xMoieo"/></a>
 <a href="https://github.com/wzwzx" title="wzwzx"><img src="https://avatars.githubusercontent.com/u/69845256?v=4" width="66;" alt="wzwzx"/></a>
 <a href="https://github.com/tosspi" title="Masone"><img src="https://avatars.githubusercontent.com/u/91527286?v=4" width="66;" alt="Masone"/></a>
-<a href="https://github.com/tianhukj" title="tianhukj"><img src="https://avatars.githubusercontent.com/u/166341634?v=4" width="66;" alt="tianhukj"/></a>
 <a href="https://github.com/Lbb886" title="LBB"><img src="https://avatars.githubusercontent.com/u/107664455?v=4" width="66;" alt="LBB"/></a>
 <a href="https://github.com/zhufacai" title="Joker"><img src="https://avatars.githubusercontent.com/u/14821269?v=4" width="66;" alt="Joker"/></a>
 <a href="https://github.com/Jochen233" title="Jochen233"><img src="https://avatars.githubusercontent.com/u/89528624?v=4" width="66;" alt="Jochen233"/></a>
@@ -324,6 +324,7 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/linhaii" title="Amitabha"><img src="https://avatars.githubusercontent.com/u/32946306?v=4" width="66;" alt="Amitabha"/></a>
 <a href="https://github.com/9527DHX" title="9527"><img src="https://avatars.githubusercontent.com/u/31348749?v=4" width="66;" alt="9527"/></a>
 <a href="https://github.com/2022471674" title="28.7"><img src="https://avatars.githubusercontent.com/u/177599986?v=4" width="66;" alt="28.7"/></a>
+<a href="https://github.com/dreamerhe114514" title="dreamerhe114514"><img src="https://avatars.githubusercontent.com/u/156502065?v=4" width="66;" alt="dreamerhe114514"/></a>
 <a href="https://github.com/citihu" title="citihu"><img src="https://avatars.githubusercontent.com/u/225527544?v=4" width="66;" alt="citihu"/></a>
 <a href="https://github.com/bbb-lsy07" title="bbb-lsy07"><img src="https://avatars.githubusercontent.com/u/183173376?v=4" width="66;" alt="bbb-lsy07"/></a>
 <a href="https://github.com/zlemoni" title="Zlemoni"><img src="https://avatars.githubusercontent.com/u/36426590?v=4" width="66;" alt="Zlemoni"/></a>
@@ -331,7 +332,6 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/ZebinGao" title="Zebin"><img src="https://avatars.githubusercontent.com/u/46494321?v=4" width="66;" alt="Zebin"/></a>
 <a href="https://github.com/akaTiger" title="Yicheng Ding"><img src="https://avatars.githubusercontent.com/u/74623731?v=4" width="66;" alt="Yicheng Ding"/></a>
 <a href="https://github.com/Veitzn1" title="Veitzn"><img src="https://avatars.githubusercontent.com/u/158764398?v=4" width="66;" alt="Veitzn"/></a>
-<a href="https://github.com/ImUpXuu" title="UpXuu"><img src="https://avatars.githubusercontent.com/u/132238077?v=4" width="66;" alt="UpXuu"/></a>
 <a href="https://github.com/zhyzy" title="Txiao Meng"><img src="https://avatars.githubusercontent.com/u/204500493?v=4" width="66;" alt="Txiao Meng"/></a>
 <a href="https://github.com/huang233893" title="Supermini233"><img src="https://avatars.githubusercontent.com/u/69844441?v=4" width="66;" alt="Supermini233"/></a>
 <a href="https://github.com/Styunlen" title="Styunlen"><img src="https://avatars.githubusercontent.com/u/30810222?v=4" width="66;" alt="Styunlen"/></a>

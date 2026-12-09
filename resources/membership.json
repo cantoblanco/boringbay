@@ -843,5 +843,14 @@
 		"name": "胡拉图说",
 		"description": "一个普通研究生的个人博客，记录思考、分享工具、观察生活。",
 		"github_username": "hulatu"
+	},
+	"132": {
+		"domain": "halfair.top",
+		"icon": "https://img.halfair.top/file/blog/1794040797226_avatar-deadpan.webp",
+		"name": "HalfAirの博客",
+		"description": "半团空气（HalfAir）的个人博客，记录技术折腾、数码外设和日常随笔。",
+		"github_username": "QAQ-AWA",
+		"tags": ["技术", "数码外设", "随笔", "游记"],
+		"feed_url": "https://halfair.top/rss.xml"
 	}
 }

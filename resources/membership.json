@@ -859,5 +859,13 @@
 		"github_username": "QAQ-AWA",
 		"tags": ["技术", "数码外设", "随笔", "游记"],
 		"feed_url": "https://halfair.top/rss.xml"
+	},
+	"134": {
+        "domain": "blog.liseezn.top",
+        "icon": "https://blog.liseezn.top/logo.webp",
+        "name": "liseezn'blog",
+        "description": "分享学习，项目，及教程",
+        "tags": ["技术", "生活", "随笔"],
+        "feed_url": "https://blog.liseezn.top/feed"
 	}
 }

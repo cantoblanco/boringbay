@@ -865,6 +865,7 @@
         "icon": "https://blog.liseezn.top/logo.webp",
         "name": "liseezn'blog",
         "description": "分享学习，项目，及教程",
+        "github_username": "liseezn",
         "tags": ["技术", "生活", "随笔"],
         "feed_url": "https://blog.liseezn.top/feed"
 	}

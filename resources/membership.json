@@ -868,5 +868,14 @@
         "github_username": "liseezn",
         "tags": ["技术", "生活", "随笔"],
         "feed_url": "https://blog.liseezn.top/feed"
-	}
+	},
+  "135": {
+    "domain": "shenye.indevs.in",
+    "icon": "https://shenye.indevs.in/logo.png",
+    "name": "深夜频段 · BY K",
+    "description": "写点代码、音乐，和深夜里值得留下的片段。",
+    "github_username": "samoye-music/shenye-fm",
+    "tags": ["技术", "音乐", "随笔"],
+    "feed_url": "https://shenye.indevs.in/rss.xml"
+  }
 }

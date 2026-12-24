@@ -519,7 +519,9 @@
 		"icon": "https://blog.gogei.top/images/favicon.ico",
 		"name": "Gogei的静默日志",
 		"description": "字如萤逝，码若流光",
-		"github_username": "gogei-cn"
+		"github_username": "gogei-cn",
+		"tags": [技术, 前端, 学习笔记, 题解, 生活, AI],
+        "feed_url": "https://blog.gogei.top/atom.xml"
 	},
 	"86": {
 		"domain": "www.hansjack.com",

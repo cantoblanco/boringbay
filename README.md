@@ -239,8 +239,8 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/kokona-shiki" title="Kokona_Shiki"><img src="https://avatars.githubusercontent.com/u/119119641?v=4" width="66;" alt="Kokona_Shiki"/></a>
 <a href="https://github.com/chocoboqjj" title="AdeleNaumann"><img src="https://avatars.githubusercontent.com/u/31750441?v=4" width="66;" alt="AdeleNaumann"/></a>
 <a href="https://github.com/jipa233" title="jipa233"><img src="https://avatars.githubusercontent.com/u/36941617?v=4" width="66;" alt="jipa233"/></a>
+<a href="https://github.com/gogei-cn" title="gogei2010"><img src="https://avatars.githubusercontent.com/u/128907557?v=4" width="66;" alt="gogei2010"/></a>
 <a href="https://github.com/qmxs" title="gitmba"><img src="https://avatars.githubusercontent.com/u/49803761?v=4" width="66;" alt="gitmba"/></a>
-<a href="https://github.com/maolog" title="Mauzhu"><img src="https://avatars.githubusercontent.com/u/17608225?v=4" width="66;" alt="Mauzhu"/></a>
 <a href="https://github.com/cxw521" title="taoziwei"><img src="https://avatars.githubusercontent.com/u/34087208?v=4" width="66;" alt="taoziwei"/></a>
 <a href="https://github.com/yunzeok" title="yunze"><img src="https://avatars.githubusercontent.com/u/97683172?v=4" width="66;" alt="yunze"/></a>
 <a href="https://github.com/QAQ-AWA" title="半团空气"><img src="https://avatars.githubusercontent.com/u/121289658?v=4" width="66;" alt="半团空气"/></a>
@@ -253,6 +253,7 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/mcenahle" title="mcenahle"><img src="https://avatars.githubusercontent.com/u/85427807?v=4" width="66;" alt="mcenahle"/></a>
 <a href="https://github.com/Peter267" title="Peter267"><img src="https://avatars.githubusercontent.com/u/175904095?v=4" width="66;" alt="Peter267"/></a>
 <a href="https://github.com/awaae001" title="awaae"><img src="https://avatars.githubusercontent.com/u/108462724?v=4" width="66;" alt="awaae"/></a>
+<a href="https://github.com/maolog" title="Mauzhu"><img src="https://avatars.githubusercontent.com/u/17608225?v=4" width="66;" alt="Mauzhu"/></a>
 <a href="https://github.com/everfu" title="伍拾柒"><img src="https://avatars.githubusercontent.com/u/74389842?v=4" width="66;" alt="伍拾柒"/></a>
 <a href="https://github.com/CasearF" title="Caesar"><img src="https://avatars.githubusercontent.com/u/75901800?v=4" width="66;" alt="Caesar"/></a>
 <a href="https://github.com/acanyo" title="Handsome"><img src="https://avatars.githubusercontent.com/u/76821797?v=4" width="66;" alt="Handsome"/></a>
@@ -263,18 +264,17 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/rt265" title="Watermelonabc"><img src="https://avatars.githubusercontent.com/u/59759428?v=4" width="66;" alt="Watermelonabc"/></a>
 <a href="https://github.com/xuanxuan666niupi666" title="XCATX"><img src="https://avatars.githubusercontent.com/u/86157698?v=4" width="66;" alt="XCATX"/></a>
 <a href="https://github.com/freedom2599" title="freedom2599"><img src="https://avatars.githubusercontent.com/u/148047066?v=4" width="66;" alt="freedom2599"/></a>
-<a href="https://github.com/gogei-cn" title="gogei2010"><img src="https://avatars.githubusercontent.com/u/128907557?v=4" width="66;" alt="gogei2010"/></a>
 <a href="https://github.com/guangzhoueven" title="guangzhoueven"><img src="https://avatars.githubusercontent.com/u/193498313?v=4" width="66;" alt="guangzhoueven"/></a>
 <a href="https://github.com/liseezn" title="liseezn"><img src="https://avatars.githubusercontent.com/u/245389185?v=4" width="66;" alt="liseezn"/></a>
 <a href="https://github.com/Catwb" title="qiyao"><img src="https://avatars.githubusercontent.com/u/111560834?v=4" width="66;" alt="qiyao"/></a>
-<a href="https://github.com/nieshilin" title="nieshilin"><img src="https://avatars.githubusercontent.com/u/116864248?v=4" width="66;" alt="nieshilin"/></a>
-<a href="https://github.com/samoye-music" title="nuvex"><img src="https://avatars.githubusercontent.com/u/369672323?v=4" width="66;" alt="nuvex"/></a>
-<a href="https://github.com/sdfghjwmbkdouble" title="sdfghjwmbkdouble"><img src="https://avatars.githubusercontent.com/u/153349302?v=4" width="66;" alt="sdfghjwmbkdouble"/></a>
-<a href="https://github.com/sefvcf" title="pannb"><img src="https://avatars.githubusercontent.com/u/134713676?v=4" width="66;" alt="pannb"/></a>
-<a href="https://github.com/spiritLHLS" title="spiritlhl"><img src="https://avatars.githubusercontent.com/u/103393591?v=4" width="66;" alt="spiritlhl"/></a>
-<a href="https://github.com/tech-fever" title="tech-fever"><img src="https://avatars.githubusercontent.com/u/105153585?v=4" width="66;" alt="tech-fever"/></a>
-<a href="https://github.com/tianhukj" title="tianhukj"><img src="https://avatars.githubusercontent.com/u/166341634?v=4" width="66;" alt="tianhukj"/></a>
 <a href="https://github.com/dysf888" title="黑歌"><img src="https://avatars.githubusercontent.com/u/47450409?v=4" width="66;" alt="黑歌"/></a>
+<a href="https://github.com/tianhukj" title="tianhukj"><img src="https://avatars.githubusercontent.com/u/166341634?v=4" width="66;" alt="tianhukj"/></a>
+<a href="https://github.com/tech-fever" title="tech-fever"><img src="https://avatars.githubusercontent.com/u/105153585?v=4" width="66;" alt="tech-fever"/></a>
+<a href="https://github.com/spiritLHLS" title="spiritlhl"><img src="https://avatars.githubusercontent.com/u/103393591?v=4" width="66;" alt="spiritlhl"/></a>
+<a href="https://github.com/sefvcf" title="pannb"><img src="https://avatars.githubusercontent.com/u/134713676?v=4" width="66;" alt="pannb"/></a>
+<a href="https://github.com/sdfghjwmbkdouble" title="sdfghjwmbkdouble"><img src="https://avatars.githubusercontent.com/u/153349302?v=4" width="66;" alt="sdfghjwmbkdouble"/></a>
+<a href="https://github.com/samoye-music" title="nuvex"><img src="https://avatars.githubusercontent.com/u/369672323?v=4" width="66;" alt="nuvex"/></a>
+<a href="https://github.com/nieshilin" title="nieshilin"><img src="https://avatars.githubusercontent.com/u/116864248?v=4" width="66;" alt="nieshilin"/></a>
 <a href="https://github.com/miniwater" title="miniwater"><img src="https://avatars.githubusercontent.com/u/14000053?v=4" width="66;" alt="miniwater"/></a>
 <a href="https://github.com/lylelove" title="lyle"><img src="https://avatars.githubusercontent.com/u/61548984?v=4" width="66;" alt="lyle"/></a>
 <a href="https://github.com/longchunxin" title="longchunxin"><img src="https://avatars.githubusercontent.com/u/169962016?v=4" width="66;" alt="longchunxin"/></a>
@@ -296,7 +296,7 @@ docs/superpowers/     V2 设计、风险登记与实施计划
 <a href="https://github.com/xiowo" title="MortalCat"><img src="https://avatars.githubusercontent.com/u/87068069?v=4" width="66;" alt="MortalCat"/></a>
 <a href="https://github.com/Elegy17" title="星然♚"><img src="https://avatars.githubusercontent.com/u/24751111?v=4" width="66;" alt="星然♚"/></a>
 <a href="https://github.com/wumingblog" title="wumingblog"><img src="https://avatars.githubusercontent.com/u/176279568?v=4" width="66;" alt="wumingblog"/></a>
-<a href="https://github.com/kobaridev" title="KoBariDevฅ"><img src="https://avatars.githubusercontent.com/u/192551955?v=4" width="66;" alt="KoBariDevฅ"/></a>
+<a href="https://github.com/KoBariDev" title="KoBariDevฅ"><img src="https://avatars.githubusercontent.com/u/192551955?v=4" width="66;" alt="KoBariDevฅ"/></a>
 <a href="https://github.com/mcxiaochenn" title="辰渊尘 ChenDusk"><img src="https://avatars.githubusercontent.com/u/130777336?v=4" width="66;" alt="辰渊尘 ChenDusk"/></a>
 <a href="https://github.com/xiaolaji404" title="小垃圾"><img src="https://avatars.githubusercontent.com/u/107843497?v=4" width="66;" alt="小垃圾"/></a>
 <a href="https://github.com/Furry-yebai" title="夜白"><img src="https://avatars.githubusercontent.com/u/127961310?v=4" width="66;" alt="夜白"/></a>

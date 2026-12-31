@@ -880,13 +880,13 @@
     "tags": ["技术", "音乐", "随笔"],
     "feed_url": "https://shenye.indevs.in/rss.xml"
   },
-"domain": "xwz.ljhliu.dpdns.org",
-  "icon": "https://xwz.ljhliu.dpdns.org/logo.png",
-  "name": "LJH的小网站",
-  "description": "有流星划过的星空才完美,有服务器烤的土豆才好吃。",
-  "github_username": "LJHliujianhui",
-  "tags": ["生活", "技术"],
-  "feed_url": "https://xwz.ljhliu.dpdns.org/rss.xml"
+  "136": {
+    "domain": "xwz.ljhliu.dpdns.org",
+    "icon": "https://xwz.ljhliu.dpdns.org/logo.png",
+    "name": "LJH的小网站",
+    "description": "有流星划过的星空才完美,有服务器烤的土豆才好吃。",
+    "github_username": "LJHliujianhui",
+    "tags": ["生活", "技术"],
+    "feed_url": "https://xwz.ljhliu.dpdns.org/rss.xml"
   }
 }
-

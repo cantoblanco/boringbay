@@ -16,21 +16,13 @@ jobs:
           fetch-depth: 0
       - name: Restore upstream formatting and append entry
         run: |
-          git show origin/main:resources/membership.json > resources/membership.json
+          git show d43cdc74e1625031d5e4030a2c838dfd57a18b4c:resources/membership.json > resources/membership.json
           python3 - <<'PY'
           p = 'resources/membership.json'
           src = open(p, encoding='utf-8').read().rstrip()
           assert src.endswith('}')
           assert '"137"' not in src
-          entry = '''  "137": {
-    "domain": "hsh-personal-blog.pages.dev",
-    "icon": "https://hsh-personal-blog.pages.dev/assets/icon-light.png",
-    "name": "拾光手记",
-    "description": "记录思考，也记录生活。一个专注技术分享与生活记录的个人博客。",
-    "github_username": "HSHSpaceX/personal-blog",
-    "tags": ["技术", "生活", "随笔"],
-    "feed_url": "https://hsh-personal-blog.pages.dev/feed.xml"
-  }'''
+          entry = '  "137": {\n    "domain": "hsh-personal-blog.pages.dev",\n    "icon": "https://hsh-personal-blog.pages.dev/assets/icon-light.png",\n    "name": "拾光手记",\n    "description": "记录思考，也记录生活。一个专注技术分享与生活记录的个人博客。",\n    "github_username": "HSHSpaceX/personal-blog",\n    "tags": ["技术", "生活", "随笔"],\n    "feed_url": "https://hsh-personal-blog.pages.dev/feed.xml"\n  }'
           body = src[:-1].rstrip() + ',\n' + entry + '\n}\n'
           open(p, 'w', encoding='utf-8').write(body)
           PY

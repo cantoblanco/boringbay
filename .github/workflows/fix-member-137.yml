@@ -1,0 +1,47 @@
+name: fix-member-137
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-member-137.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: add-boringbay-member-137
+          fetch-depth: 0
+      - name: Restore upstream formatting and append entry
+        run: |
+          git show origin/main:resources/membership.json > resources/membership.json
+          python3 - <<'PY'
+          p = 'resources/membership.json'
+          src = open(p, encoding='utf-8').read().rstrip()
+          assert src.endswith('}')
+          assert '"137"' not in src
+          entry = '''  "137": {
+    "domain": "hsh-personal-blog.pages.dev",
+    "icon": "https://hsh-personal-blog.pages.dev/assets/icon-light.png",
+    "name": "拾光手记",
+    "description": "记录思考，也记录生活。一个专注技术分享与生活记录的个人博客。",
+    "github_username": "HSHSpaceX/personal-blog",
+    "tags": ["技术", "生活", "随笔"],
+    "feed_url": "https://hsh-personal-blog.pages.dev/feed.xml"
+  }'''
+          body = src[:-1].rstrip() + ',\n' + entry + '\n}\n'
+          open(p, 'w', encoding='utf-8').write(body)
+          PY
+          python3 -c "import json; d=json.load(open('resources/membership.json',encoding='utf-8')); assert d['137']['domain']=='hsh-personal-blog.pages.dev'; print(len(d))"
+          git config user.name 'HSHSpaceX'
+          git config user.email 'HSH20130730@outlook.com'
+          git add resources/membership.json
+          git commit -m 'Add 拾光手记 to Boring Bay membership'
+          git push
+      - name: Remove one-off workflow
+        run: |
+          git rm .github/workflows/fix-member-137.yml
+          git commit -m 'chore: remove one-off membership formatting workflow'
+          git push

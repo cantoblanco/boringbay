@@ -888,5 +888,14 @@
     "github_username": "LJHliujianhui",
     "tags": ["生活", "技术"],
     "feed_url": "https://xwz.ljhliu.dpdns.org/rss.xml"
+  },
+  "137": {
+    "domain": "hsh-personal-blog.pages.dev",
+    "icon": "https://hsh-personal-blog.pages.dev/assets/icon-light.png",
+    "name": "拾光手记",
+    "description": "记录思考，也记录生活。一个专注技术分享与生活记录的个人博客。",
+    "github_username": "HSHSpaceX/personal-blog",
+    "tags": ["技术", "生活", "随笔"],
+    "feed_url": "https://hsh-personal-blog.pages.dev/feed.xml"
   }
 }
